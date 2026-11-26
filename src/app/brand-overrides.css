@@ -1403,6 +1403,59 @@
   .clipping-hero-visual span { animation: none; }
 }
 
+/* Campaign portfolio and consent based TikTok embeds */
+.homepage-tiktok { padding: clamp(58px, 8vw, 108px) 0; background: var(--navy); color: #fff; }
+.homepage-tiktok-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(330px, 1.1fr); gap: clamp(36px, 8vw, 110px); align-items: center; }
+.homepage-tiktok h2, .homepage-tiktok p { color: #fff; }
+.homepage-tiktok h2 { margin: 10px 0 18px; font-size: clamp(2.55rem, 5vw, 4.7rem); }
+.homepage-tiktok p { max-width: 650px; line-height: 1.55; }
+.homepage-tiktok-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; }
+.homepage-tiktok .text-link { color: #91b9ff; }
+.tiktok-profile-card { min-width: 0; padding: 18px; background: #fff; color: var(--navy); border-radius: 16px; box-shadow: 0 18px 46px rgba(0,0,0,.18); }
+.tiktok-profile-card .tiktok-embed { min-width: 0 !important; max-width: 100% !important; margin: 0 auto !important; }
+.tiktok-profile-consent { display: flex; width: 100%; min-height: 340px; flex-direction: column; align-items: flex-start; justify-content: flex-end; padding: 28px; border: 0; background: linear-gradient(135deg, #edf4ff, #fff); color: var(--navy); cursor: pointer; text-align: left; }
+.tiktok-profile-consent strong { margin: 8px 0; font-size: 2rem; }
+.campaign-card { display: grid; grid-template-columns: minmax(220px, .62fr) minmax(0, 1.38fr); align-items: stretch; border: 1px solid var(--line); background: #fff; }
+.campaign-card > img { width: 100%; height: 100%; min-height: 260px; object-fit: contain; padding: 34px; background: var(--navy); }
+.campaign-card > div { padding: clamp(28px, 5vw, 58px); }
+.campaign-card h3 { margin: 8px 0 14px; font-size: clamp(2rem, 4vw, 3.5rem); }
+.campaign-card p { max-width: 650px; color: #475569; font-size: 1.12rem; line-height: 1.55; }
+.campaign-section { padding: clamp(58px, 8vw, 100px) 0; }
+.campaign-section-wash { background: var(--wash); }
+.campaign-section h2 { margin: 10px 0 14px; font-size: clamp(2.4rem, 4.5vw, 4.5rem); }
+.campaign-section > .container > p { max-width: 760px; margin: 0 0 32px; color: #475569; font-size: 1.1rem; line-height: 1.55; }
+.campaign-video-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.campaign-video-card { min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: #fff; box-shadow: 0 10px 24px rgba(8,27,56,.08); }
+.campaign-video-consent { display: flex; aspect-ratio: 9 / 16; width: 100%; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 8px; padding: 20px; border: 0; background: linear-gradient(155deg, #0b2143, #1768ff); color: #fff; cursor: pointer; text-align: left; }
+.campaign-video-consent strong { font-size: 1.35rem; }
+.campaign-video-consent small { max-width: 170px; color: #dbe8ff; line-height: 1.35; }
+.campaign-video-consent > span:last-child { margin-top: 10px; font-size: 1.4rem; }
+.campaign-video-player { display: block; aspect-ratio: 9 / 16; width: 100%; border: 0; background: var(--navy); }
+.campaign-video-card footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 13px 14px; font-size: .82rem; font-weight: 750; }
+.campaign-video-card footer a { color: var(--navy); text-decoration: none; }
+.campaign-video-card footer a:last-child { color: var(--blue); }
+.campaign-final { padding: clamp(64px, 9vw, 118px) 0; background: var(--navy); color: #fff; text-align: center; }
+.campaign-final h2 { margin: 0; font-size: clamp(2.5rem, 5vw, 5.2rem); }
+.campaign-final p { max-width: 760px; margin: 22px auto 30px; color: #d8e3f2; font-size: 1.13rem; line-height: 1.55; }
+.campaign-final > .container > div { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+.campaign-final .button-secondary { border-color: #fff; color: #fff; }
+.service-bullet-list { margin: 0; padding: 0; list-style: none; }
+.service-bullet-list li { position: relative; padding: 14px 0 14px 24px; border-bottom: 1px solid #ffffff35; font-weight: 750; }
+.service-bullet-list li::before { position: absolute; top: 22px; left: 0; width: 8px; height: 8px; background: var(--blue); content: ""; }
+
+@media (max-width: 900px) {
+  .homepage-tiktok-grid, .campaign-card { grid-template-columns: 1fr; }
+  .campaign-video-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .campaign-card > img { min-height: 200px; max-height: 300px; }
+}
+
+@media (max-width: 600px) {
+  .homepage-tiktok-actions { align-items: stretch; flex-direction: column; }
+  .homepage-tiktok-actions .button { text-align: center; }
+  .campaign-video-gallery { gap: 12px; }
+  .campaign-video-card footer { align-items: flex-start; flex-direction: column; }
+}
+
 /* Full horizontal header mark supplied for The Bloxline. */
 .topbar > a {
   width: 250px;

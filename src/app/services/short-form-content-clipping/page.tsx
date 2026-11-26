@@ -1,7 +1,9 @@
 import type {Metadata} from "next"
 import Link from "next/link"
 import TikTokGallery, {type TikTokGalleryVideo} from "@/components/TikTokGallery"
+import TikTokVideoGallery from "@/components/TikTokVideoGallery"
 import {siteConfig} from "@/lib/site"
+import {mmaOriginalVideos} from "@/content/campaigns"
 
 export const metadata: Metadata = {
   title: {absolute: "Roblox Short Form Content Editing | The Bloxline"},
@@ -52,6 +54,8 @@ export default function ShortFormContentClippingPage() {
     <section className="clipping-pricing"><div className="container"><div className="agency-section-head"><span className="eyebrow">Simple monthly support</span><h2>Choose the volume that fits your game.</h2></div><div className="clipping-pricing-grid">{packages.map((tier) => <article className={`pricing-card ${tier.featured ? "clipping-pricing-featured" : ""}`} key={tier.name}>{tier.featured && <span className="badge">Recommended</span>}<span className="eyebrow">{tier.name}</span><h3>{tier.price} <small>{tier.detail}</small></h3><ul>{tier.items.map((item) => <li key={item}>{item}</li>)}</ul><a className="button" href={discoveryLink}>Book a Discovery Call</a></article>)}</div></div></section>
 
     <section className="clipping-examples" id="examples"><div className="container"><div className="agency-section-head"><span className="eyebrow">Portfolio</span><h2>Recent Clips</h2><p>Examples will appear here as TikTok videos are published. The gallery is ready for responsive official TikTok embeds.</p></div><TikTokGallery videos={recentClips} /></div></section>
+
+    <section className="campaign-section campaign-section-wash"><div className="container"><span className="eyebrow">See our clips in action</span><h2>Gameplay content for MMA Rise To Champion.</h2><p>We play Roblox games, identify engaging gameplay moments and turn them into short form content for TikTok, YouTube Shorts and Instagram Reels.</p><TikTokVideoGallery videos={mmaOriginalVideos} label="Produced by The Bloxline"/><a className="button" href={discoveryLink}>Get clips created for your game</a></div></section>
 
     <section className="service-section container"><div className="clipping-faq"><div><span className="eyebrow">Questions</span><h2>Frequently asked questions</h2></div><div>{faqs.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div></div></section>
 

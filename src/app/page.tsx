@@ -9,6 +9,8 @@ import {GeeiqReferral} from "@/components/GeeiqReferral"
 import {GameCard} from "@/components/GameCard"
 import {getAllGames} from "@/lib/games"
 import {BrowserFrame} from "@/components/BrowserFrame"
+import TikTokProfileEmbed from "@/components/TikTokProfileEmbed"
+import CampaignCard from "@/components/CampaignCard"
 
 export const metadata: Metadata = {
   title: {absolute: "The Bloxline | Roblox Community Building for Games, Studios and Brands"},
@@ -45,6 +47,10 @@ export default async function Home() {
       <div><span className="eyebrow">Start with the player</span><h2>A fresh perspective can reveal what a team no longer sees.</h2></div>
       <div><p>When you know a Roblox game inside out, it can be hard to experience it like somebody playing for the first time. Bloxline Playtest records that first experience and turns it into practical player feedback.</p><p>Then, once players are in the game, we can help build a community where they can continue the conversation, share feedback and stay connected to your studio.</p><Link className="text-link" href="/services/playtest">Explore Bloxline Playtest</Link></div>
     </section>
+
+    <section className="homepage-tiktok"><div className="container homepage-tiktok-grid"><div><span className="eyebrow">Content in action</span><h2>Roblox is what we do.</h2><p>We don&apos;t just market Roblox games. We play them, discover them and create content around them. Explore some of our latest Roblox gameplay, discoveries and gaming moments.</p><div className="homepage-tiktok-actions"><a className="button" href="https://www.tiktok.com/@thebloxline" target="_blank" rel="noreferrer">Follow The Bloxline on TikTok</a><Link className="text-link" href="/services/short-form-content-clipping">Get content created for your game</Link></div></div><TikTokProfileEmbed username="thebloxline"/></div></section>
+
+    <section className="section container"><div className="section-heading"><div><span className="eyebrow">Our work</span><h2>Campaigns built around Roblox.</h2></div><Link className="text-link" href="/work">View our work</Link></div><CampaignCard/></section>
 
     <section className="agency-services" id="services">
       <div className="container"><div className="agency-section-head"><span className="eyebrow">What we do</span><h2>Core services for Roblox studios</h2></div><div className="agency-service-grid agency-service-grid-home">{services.map((service) => <article className="agency-service-card" key={service.title}><h3>{service.title}</h3><p>{service.copy}</p><ul>{service.items.map((item) => <li key={item}>{item}</li>)}</ul><p className="service-detail"><strong>{service.price}</strong></p><Link className="text-link" href={service.href}>{service.cta}</Link></article>)}</div></div>
