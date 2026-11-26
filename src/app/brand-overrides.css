@@ -1412,7 +1412,8 @@
 .homepage-tiktok-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; }
 .homepage-tiktok .text-link { color: #91b9ff; }
 .tiktok-profile-card { min-width: 0; padding: 18px; background: #fff; color: var(--navy); border-radius: 16px; box-shadow: 0 18px 46px rgba(0,0,0,.18); }
-.tiktok-profile-card .tiktok-embed { min-width: 0 !important; max-width: 100% !important; margin: 0 auto !important; }
+.tiktok-profile-card .tiktok-embed { min-width: 0 !important; max-width: 100% !important; min-height: 0 !important; aspect-ratio: auto; margin: 0 auto !important; background: transparent; }
+.tiktok-profile-card .text-link { display: inline-block; margin-top: 14px; }
 .tiktok-profile-consent { display: flex; width: 100%; min-height: 340px; flex-direction: column; align-items: flex-start; justify-content: flex-end; padding: 28px; border: 0; background: linear-gradient(135deg, #edf4ff, #fff); color: var(--navy); cursor: pointer; text-align: left; }
 .tiktok-profile-consent strong { margin: 8px 0; font-size: 2rem; }
 .campaign-card { display: grid; grid-template-columns: minmax(220px, .62fr) minmax(0, 1.38fr); align-items: stretch; border: 1px solid var(--line); background: #fff; }

@@ -1,6 +1,6 @@
 "use client"
 
-import {useEffect, useState} from "react"
+import {useEffect} from "react"
 
 let profileScriptPromise: Promise<void> | undefined
 
@@ -25,13 +25,12 @@ function loadTikTokProfileScript() {
 }
 
 export default function TikTokProfileEmbed({username}: {username: string}) {
-  const [loaded, setLoaded] = useState(false)
   const profileUrl = `https://www.tiktok.com/@${username}`
 
-  useEffect(() => { if (loaded) void loadTikTokProfileScript().catch(() => undefined) }, [loaded])
+  useEffect(() => { void loadTikTokProfileScript().catch(() => undefined) }, [])
 
   return <div className="tiktok-profile-card">
-    {loaded ? <blockquote className="tiktok-embed" cite={profileUrl} data-unique-id={username} data-embed-type="creator" data-embed-from="oembed"><section><a href={profileUrl} target="_blank" rel="noreferrer">@{username}</a></section></blockquote> : <button className="tiktok-profile-consent" onClick={() => setLoaded(true)}><span className="eyebrow">Official TikTok profile</span><strong>@{username}</strong><span>Load recent videos from TikTok</span></button>}
+    <blockquote className="tiktok-embed" cite={profileUrl} data-unique-id={username} data-embed-type="creator" data-embed-from="oembed"><section><a href={profileUrl} target="_blank" rel="noreferrer">@{username}</a></section></blockquote>
     <a className="text-link" href={profileUrl} target="_blank" rel="noreferrer">Follow The Bloxline on TikTok</a>
   </div>
 }
