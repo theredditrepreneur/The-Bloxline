@@ -1440,6 +1440,12 @@
 .campaign-final p { max-width: 760px; margin: 22px auto 30px; color: #d8e3f2; font-size: 1.13rem; line-height: 1.55; }
 .campaign-final > .container > div { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
 .campaign-final .button-secondary { border-color: #fff; color: #fff; }
+.campaign-metric-breakdown { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 30px; }
+.campaign-metric-breakdown > div { padding: 26px; border: 1px solid #ffffff35; background: #ffffff0d; }
+.campaign-metric-breakdown .eyebrow { color: #8bb5ff; }
+.campaign-metric-breakdown ul { margin: 16px 0 0; padding: 0; list-style: none; }
+.campaign-metric-breakdown li { display: flex; justify-content: space-between; gap: 14px; padding: 10px 0; border-top: 1px solid #ffffff22; color: #d8e3f2; }
+.campaign-metric-breakdown strong { color: #fff; }
 .service-bullet-list { margin: 0; padding: 0; list-style: none; }
 .service-bullet-list li { position: relative; padding: 14px 0 14px 24px; border-bottom: 1px solid #ffffff35; font-weight: 750; }
 .service-bullet-list li::before { position: absolute; top: 22px; left: 0; width: 8px; height: 8px; background: var(--blue); content: ""; }
@@ -1447,6 +1453,7 @@
 @media (max-width: 900px) {
   .homepage-tiktok-grid, .campaign-card { grid-template-columns: 1fr; }
   .campaign-video-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .campaign-metric-breakdown { grid-template-columns: 1fr; }
   .campaign-card > img { min-height: 200px; max-height: 300px; }
 }
 
