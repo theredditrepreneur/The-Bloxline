@@ -11,6 +11,7 @@ import {getAllGames} from "@/lib/games"
 import {BrowserFrame} from "@/components/BrowserFrame"
 import TikTokProfileEmbed from "@/components/TikTokProfileEmbed"
 import CampaignCard from "@/components/CampaignCard"
+import {OriginalsPromo} from "@/components/OriginalsPromo"
 
 export const metadata: Metadata = {
   title: {absolute: "The Bloxline | Roblox Community Building for Games, Studios and Brands"},
@@ -42,6 +43,8 @@ export default async function Home() {
         <small>Independent player feedback and community building for Roblox studios.</small>
       </div>
     </header>
+
+    <OriginalsPromo/>
 
     <section className="agency-lead container">
       <div><span className="eyebrow">Start with the player</span><h2>A fresh perspective can reveal what a team no longer sees.</h2></div>
