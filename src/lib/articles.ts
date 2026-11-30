@@ -65,11 +65,12 @@ function mapSanityArticle(document: Record<string, unknown>): Article | null {
 }
 
 export async function getAllArticles(includeDrafts = process.env.NODE_ENV !== "production"): Promise<Article[]> {
+  const localArticles = getLocalArticles(includeDrafts)
   try {
     const result = await sanityFetch({query: includeDrafts ? allArticlesIncludingEditorialDraftsQuery : allArticlesQuery, perspective: "published", stega: false})
     const documents = result.data as Record<string, unknown>[]
     const articles = documents.map(mapSanityArticle).filter((article): article is Article => article !== null)
-    return articles.length ? articles.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt)) : getLocalArticles(includeDrafts)
+    return [...articles, ...localArticles].sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
   } catch (error) {
     console.error("Sanity is unavailable. Using local article files.", error)
     return getLocalArticles(includeDrafts)
