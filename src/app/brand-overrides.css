@@ -621,6 +621,12 @@
   }
 }
 
+/* Consistent paragraph rhythm across long form content and service pages. */
+main p + p { margin-top: 1.15em; }
+.homepage-job p + p { margin-top: 3px; }
+.game-card p + p { margin-top: 0; }
+.tiktok-card-meta p + p, .tiktok-card-invalid p + p { margin-top: 5px; }
+
 /* Jobs desk */
 .jobs-head p { max-width: 780px; }
 .jobs-head .jobs-subtitle { color: var(--navy); font-size: clamp(1.25rem, 2vw, 1.6rem); font-weight: 700; margin-bottom: 12px; }
