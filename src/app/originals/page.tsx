@@ -18,6 +18,7 @@ export default function OriginalsPage() {
         <Image src="/originals/clutchpoint.jpg" alt="CLUTCHPOINT logo and Roblox game artwork" width={1254} height={1254} sizes="(max-width: 900px) 100vw, 55vw" style={{height: "auto", minHeight: 0, objectFit: "contain"}}/>
         <div>
           <span className="eyebrow">The Bloxline Originals</span>
+          <span className="originals-status">Public beta</span>
           <h2 id="clutchpoint">CLUTCHPOINT</h2>
           <h3>Why I built CLUTCHPOINT</h3>
           <p>I enjoyed playing RIVALS, but I was getting tired of traditional first person shooters. I wanted to build an alternative that captured the intensity I enjoyed in RIVALS without feeling like another version of the same game. CLUTCHPOINT grew out of that idea.</p>
