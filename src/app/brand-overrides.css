@@ -172,6 +172,7 @@
 .originals-promo-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(440px, 1.1fr); gap: clamp(32px, 6vw, 76px); align-items: center; }
 .originals-promo .eyebrow, .originals-promo .text-link { color: #55b4ff; }
 .originals-promo h2 { max-width: 620px; margin: 12px 0 18px; color: #fff; font-size: clamp(2.5rem, 5vw, 5rem); }
+.originals-promo article h3 { color: #fff; }
 .originals-promo p { max-width: 620px; margin: 0; font-size: 1.1rem; line-height: 1.65; }
 .originals-status { display: inline-block; margin: 0 0 0 6px; padding: 4px 8px; background: #f4bf25; color: #071a37; font-size: .72rem; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; vertical-align: middle; }
 .originals-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 26px; }
