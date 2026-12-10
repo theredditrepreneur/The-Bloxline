@@ -19,7 +19,8 @@ export default function OriginalsPage() {
         <div>
           <span className="eyebrow">The Bloxline Originals</span>
           <h2 id="clutchpoint">CLUTCHPOINT</h2>
-          <p>Explore CLUTCHPOINT on Roblox.</p>
+          <h3>Why I built CLUTCHPOINT</h3>
+          <p>I enjoyed playing RIVALS, but I was getting tired of traditional first person shooters. I wanted to build an alternative that captured the intensity I enjoyed in RIVALS without feeling like another version of the same game. CLUTCHPOINT grew out of that idea.</p>
           <div className="originals-actions">
             <a className="button" href="https://www.roblox.com/games/136537712801509/CLUTCHPOINT" target="_blank" rel="noopener noreferrer">Play CLUTCHPOINT on Roblox</a>
           </div>
