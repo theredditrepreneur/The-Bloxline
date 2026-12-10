@@ -1,3 +1,12 @@
+export const clutchpoint = {
+  title: "CLUTCHPOINT",
+  href: "https://www.roblox.com/games/136537712801509/CLUTCHPOINT",
+  pageHref: "/originals#clutchpoint",
+  status: "Public beta",
+  thumbnail: "/originals/clutchpoint-neon-arena.png",
+  description: "Outshoot. Outsmart. Outlast. Play short competitive matches in Clutch Point or Deathmatch.",
+} as const
+
 export const strikeAcademy = {
   title: "Strike Academy",
   href: "https://www.roblox.com/games/103943490250042/Strike-Academy",
